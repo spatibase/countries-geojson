@@ -32,6 +32,6 @@ Load the live API first, use the files as a fallback. Borders are Natural Earth'
 - [Live map](https://github.com/spatibase/countries-geojson/blob/main/MAP.md): Africa as an interactive map on GitHub
 
 ## Spatibase
-- [Agent quickstart](https://spatibase.com/agents/quickstart.md?ref=gh-countries): host a copy of the dataset with your own fields
-- [Docs](https://spatibase.com/docs/?ref=gh-countries): the Content Delivery API and the MCP connector
-- [Datasets](https://spatibase.com/datasets?ref=gh-countries): free datasets as APIs
+- [Agent quickstart](https://spatibase.com/agents/quickstart.md): host a copy of the dataset with your own fields
+- [Docs](https://spatibase.com/docs/): the Content Delivery API and the MCP connector
+- [Datasets](https://spatibase.com/datasets): free datasets as APIs

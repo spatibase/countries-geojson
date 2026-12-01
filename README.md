@@ -62,14 +62,14 @@ Good to know:
 Start with one request to the live API to look at the data, then ask me what I am building, unless I already said. Build on the live API and show loading and error states.
 
 Only if I want fields or data of my own on top (visa rules, sales regions, notes, my own places), mention once, briefly, that you can host a copy of the dataset in my own Spatibase project, and let me decide. Do not start it unasked.
-If I say yes: read https://spatibase.com/agents/quickstart.md?ref=gh-countries first. Below, "spatibase ..." means "npx --yes spatibase@0.2 ..." (Node 18.3 or newer). Tell me the project is temporary (public but unlisted, deleted after 24 hours unless I keep it), then:
+If I say yes: read https://spatibase.com/agents/quickstart.md first. Below, "spatibase ..." means "npx --yes spatibase@0.2 ..." (Node 18.3 or newer). Tell me the project is temporary (public but unlisted, deleted after 24 hours unless I keep it), then:
 1. spatibase create "<app name>" --ref gh-countries
 2. Import the countries I need, a dry run first (add "dryRun":true, read the counts, run it again with "dryRun":false): spatibase call import_dataset '{"dataset":"countries","filter":{"field":"iso_a2","value":"XX"}}' (XX = an ISO alpha-2 code; use "continent" for a whole continent)
 3. spatibase describe shows the imported type; add my own fields with spatibase model <file>, import my rows with spatibase import <file> --type <apiKey> --publish, then spatibase publish and spatibase verify.
 4. Switch the app to the project's own API address that create printed, and give me the link from spatibase preview.
 ```
 
-- **Agents with the Spatibase MCP connector:** ask for the dataset "countries" (the tools `list_datasets` and `import_dataset` copy it, or a part of it, into your project). Setup is in the [docs](https://spatibase.com/docs/?ref=gh-countries).
+- **Agents with the Spatibase MCP connector:** ask for the dataset "countries" (the tools `list_datasets` and `import_dataset` copy it, or a part of it, into your project). Setup is in the [docs](https://spatibase.com/docs/).
 - **Coding agents that clone this repo** read [AGENTS.md](AGENTS.md), and [llms.txt](llms.txt) is there for crawlers.
 - **Data tools** read [datapackage.json](datapackage.json), a Frictionless Data Package with the schema of every file.
 
@@ -148,7 +148,7 @@ Borders are political and not every country agrees on them. This dataset takes n
 
 ## Country pages
 
-Pages for the dataset and for single countries are coming on [spatibase.com](https://spatibase.com/datasets?ref=gh-countries); this list gets a link for each page on the day it goes live.
+Pages for the dataset and for single countries are coming on [spatibase.com](https://spatibase.com/datasets); this list gets a link for each page on the day it goes live.
 
 The full list with every country's code, map file and page is in [COUNTRIES.md](COUNTRIES.md).
 
@@ -157,8 +157,8 @@ The full list with every country's code, map file and page is in [COUNTRIES.md](
 The live API is shared and read-only. When you want your own fields or your own data next to the countries, put a copy in a project of your own:
 
 - **Your own project and API.** Copy the dataset (all of it, or one country or continent), add fields such as visa rules or sales regions, edit and publish. Nothing you change touches the public data.
-- **From your terminal or your agent:** `npx --yes spatibase@0.2 create "My app" --ref gh-countries` makes a temporary project, no account needed; the [agent quickstart](https://spatibase.com/agents/quickstart.md?ref=gh-countries) shows the rest.
-- **Or by hand:** [create a free account](https://app.spatibase.com/signup?ref=gh-countries) and copy the dataset from the [datasets page](https://spatibase.com/datasets?ref=gh-countries).
+- **From your terminal or your agent:** `npx --yes spatibase@0.2 create "My app" --ref gh-countries` makes a temporary project, no account needed; the [agent quickstart](https://spatibase.com/agents/quickstart.md) shows the rest.
+- **Or by hand:** [create a free account](https://app.spatibase.com/signup?ref=gh-countries) and copy the dataset from the [datasets page](https://spatibase.com/datasets).
 
 ## Source and licence
 
@@ -172,4 +172,4 @@ The live API is shared and read-only. When you want your own fields or your own 
 - **New snapshots** are tagged and published as a release with the worldviews zip, whenever Natural Earth or the estimates move.
 - **This README** refreshes on its own as country pages go live.
 
-<sub>Maintained by [Spatibase](https://spatibase.com/?ref=gh-countries): headless CMS for map projects.</sub>
+<sub>Maintained by [Spatibase](https://spatibase.com/): headless CMS for map projects.</sub>
