@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Sint Maarten","name_long":"Sint Maarten","formal_name":"Sint Maarten (Dutch part)","iso_a2":"SX","iso_a3":"SXM","iso_n3":"534","adm0_a3":"SXM","wikidata":"Q26273","type":"country","sovereign":"Netherlands","sovereign_iso_a3":"NLD","disputed":false,"continent":"North America","region_un":"Americas","subregion":"Caribbean","population":40733,"population_year":2019,"area_km2":23.358,"label_lat":18.04088,"label_lng":-63.070133,"bbox":[-63.11889,18.01911,-63.01757,18.06212],"neighbours":["MAF"],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-63.107,18.06212],[-63.09765,18.03596],[-63.03063,18.01911],[-63.01757,18.03339],[-63.107,18.06212]]]}}
+]}

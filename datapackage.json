@@ -1,0 +1,812 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "countries-geojson",
+  "title": "Countries GeoJSON",
+  "description": "Every country and territory of the world as GeoJSON boundaries with ISO codes, capitals, population, area and neighbours. Natural Earth, public domain.",
+  "version": "2026-12-01",
+  "homepage": "https://github.com/spatibase/countries-geojson",
+  "keywords": [
+    "countries",
+    "geojson",
+    "boundaries",
+    "ISO 3166",
+    "natural earth"
+  ],
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "title": "Public domain",
+      "path": "https://www.naturalearthdata.com/about/terms-of-use/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Natural Earth",
+      "path": "https://www.naturalearthdata.com/",
+      "version": "5.1.2"
+    }
+  ],
+  "resources": [
+    {
+      "name": "countries",
+      "title": "Countries, standard level of detail",
+      "description": "Every country and territory as a polygon, about the 1:50m level of Natural Earth, five decimals. RFC 7946.",
+      "path": "data/countries.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "bytes": 3877781,
+      "hash": "sha256:20c5b7a12fa7b1b01870065deecbd06fa7bcf2f76f4e6689828a500c7f0ecb80",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name (Natural Earth NAME)"
+          },
+          {
+            "name": "adm0_a3",
+            "type": "string",
+            "description": "Natural Earth ADM0_A3, unique for every feature, also those without an ISO code"
+          },
+          {
+            "name": "name_long",
+            "type": "string",
+            "description": "Longer common name"
+          },
+          {
+            "name": "formal_name",
+            "type": "string",
+            "description": "Official name"
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2; empty when the area has no code"
+          },
+          {
+            "name": "iso_a3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3; empty when the area has no code"
+          },
+          {
+            "name": "iso_n3",
+            "type": "string",
+            "description": "ISO 3166-1 numeric, three digits"
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "sovereign country, country, dependency, disputed, indeterminate, lease, sovereignty or breakaway"
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Name of the sovereign state; empty for disputed areas"
+          },
+          {
+            "name": "sovereign_iso_a3",
+            "type": "string",
+            "description": "ISO alpha-3 of the sovereign state; lists the dependencies of a country"
+          },
+          {
+            "name": "disputed",
+            "type": "boolean",
+            "description": "True for an area that several countries claim"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Africa, Antarctica, Asia, Europe, North America, Oceania, South America or Seven seas (open ocean)"
+          },
+          {
+            "name": "region_un",
+            "type": "string",
+            "description": "United Nations region"
+          },
+          {
+            "name": "subregion",
+            "type": "string",
+            "description": "United Nations subregion"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimate, see the population year"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year of the population estimate"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in km², computed from the full 1:10m geometry"
+          },
+          {
+            "name": "label_lat",
+            "type": "number",
+            "description": "Latitude of the point where Natural Earth puts the name"
+          },
+          {
+            "name": "label_lng",
+            "type": "number",
+            "description": "Longitude of the label point"
+          },
+          {
+            "name": "bbox",
+            "type": "array",
+            "itemType": "number",
+            "description": "west,south,east,north; west is larger than east when the area crosses the antimeridian"
+          },
+          {
+            "name": "neighbours",
+            "type": "array",
+            "itemType": "string",
+            "description": "ISO alpha-3 codes of the countries it shares a border with, comma separated"
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital city; several capitals are joined with \" / \""
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-light",
+      "title": "Countries, light level of detail",
+      "description": "The same features at about the 1:110m level, four decimals, about a quarter of the size.",
+      "path": "data/countries-light.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "bytes": 965321,
+      "hash": "sha256:c94148ebe67bea9a562f764430efe7d672448b739a40125677728895d7c3f839",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name (Natural Earth NAME)"
+          },
+          {
+            "name": "adm0_a3",
+            "type": "string",
+            "description": "Natural Earth ADM0_A3, unique for every feature, also those without an ISO code"
+          },
+          {
+            "name": "name_long",
+            "type": "string",
+            "description": "Longer common name"
+          },
+          {
+            "name": "formal_name",
+            "type": "string",
+            "description": "Official name"
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2; empty when the area has no code"
+          },
+          {
+            "name": "iso_a3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3; empty when the area has no code"
+          },
+          {
+            "name": "iso_n3",
+            "type": "string",
+            "description": "ISO 3166-1 numeric, three digits"
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "sovereign country, country, dependency, disputed, indeterminate, lease, sovereignty or breakaway"
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Name of the sovereign state; empty for disputed areas"
+          },
+          {
+            "name": "sovereign_iso_a3",
+            "type": "string",
+            "description": "ISO alpha-3 of the sovereign state; lists the dependencies of a country"
+          },
+          {
+            "name": "disputed",
+            "type": "boolean",
+            "description": "True for an area that several countries claim"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Africa, Antarctica, Asia, Europe, North America, Oceania, South America or Seven seas (open ocean)"
+          },
+          {
+            "name": "region_un",
+            "type": "string",
+            "description": "United Nations region"
+          },
+          {
+            "name": "subregion",
+            "type": "string",
+            "description": "United Nations subregion"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimate, see the population year"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year of the population estimate"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in km², computed from the full 1:10m geometry"
+          },
+          {
+            "name": "label_lat",
+            "type": "number",
+            "description": "Latitude of the point where Natural Earth puts the name"
+          },
+          {
+            "name": "label_lng",
+            "type": "number",
+            "description": "Longitude of the label point"
+          },
+          {
+            "name": "bbox",
+            "type": "array",
+            "itemType": "number",
+            "description": "west,south,east,north; west is larger than east when the area crosses the antimeridian"
+          },
+          {
+            "name": "neighbours",
+            "type": "array",
+            "itemType": "string",
+            "description": "ISO alpha-3 codes of the countries it shares a border with, comma separated"
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital city; several capitals are joined with \" / \""
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-csv",
+      "title": "Countries, table without geometry",
+      "description": "One row per feature with the facts and the label point, no geometry. Opens in Excel, Google Sheets and QGIS.",
+      "profile": "tabular-data-resource",
+      "path": "data/countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 57955,
+      "hash": "sha256:682b94482a7c6a782a00458988e0c75686ba6082922e1f833f4589aa05ad97b3",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name (Natural Earth NAME)"
+          },
+          {
+            "name": "name_long",
+            "type": "string",
+            "description": "Longer common name"
+          },
+          {
+            "name": "formal_name",
+            "type": "string",
+            "description": "Official name"
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2; empty when the area has no code"
+          },
+          {
+            "name": "iso_a3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3; empty when the area has no code"
+          },
+          {
+            "name": "iso_n3",
+            "type": "string",
+            "description": "ISO 3166-1 numeric, three digits"
+          },
+          {
+            "name": "adm0_a3",
+            "type": "string",
+            "description": "Natural Earth ADM0_A3, unique for every feature, also those without an ISO code"
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "sovereign country, country, dependency, disputed, indeterminate, lease, sovereignty or breakaway"
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Name of the sovereign state; empty for disputed areas"
+          },
+          {
+            "name": "sovereign_iso_a3",
+            "type": "string",
+            "description": "ISO alpha-3 of the sovereign state; lists the dependencies of a country"
+          },
+          {
+            "name": "disputed",
+            "type": "boolean",
+            "description": "True for an area that several countries claim"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Africa, Antarctica, Asia, Europe, North America, Oceania, South America or Seven seas (open ocean)"
+          },
+          {
+            "name": "region_un",
+            "type": "string",
+            "description": "United Nations region"
+          },
+          {
+            "name": "subregion",
+            "type": "string",
+            "description": "United Nations subregion"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimate, see the population year"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year of the population estimate"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in km², computed from the full 1:10m geometry"
+          },
+          {
+            "name": "label_lat",
+            "type": "number",
+            "description": "Latitude of the point where Natural Earth puts the name"
+          },
+          {
+            "name": "label_lng",
+            "type": "number",
+            "description": "Longitude of the label point"
+          },
+          {
+            "name": "bbox_west",
+            "type": "number",
+            "description": "West edge of the bounding box; larger than bbox_east when the area crosses the antimeridian"
+          },
+          {
+            "name": "bbox_south",
+            "type": "number",
+            "description": "South edge of the bounding box"
+          },
+          {
+            "name": "bbox_east",
+            "type": "number",
+            "description": "East edge of the bounding box"
+          },
+          {
+            "name": "bbox_north",
+            "type": "number",
+            "description": "North edge of the bounding box"
+          },
+          {
+            "name": "neighbours",
+            "type": "string",
+            "description": "ISO alpha-3 codes of the countries it shares a border with, separated by semicolons"
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital city; several capitals are joined with \" / \""
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-country",
+      "title": "One file per country",
+      "description": "One GeoJSON file per feature with an ISO alpha-2 code, named by that code in lower case, standard level of detail.",
+      "path": [
+        "data/by-country/ad.geojson",
+        "data/by-country/ae.geojson",
+        "data/by-country/af.geojson",
+        "data/by-country/ag.geojson",
+        "data/by-country/ai.geojson",
+        "data/by-country/al.geojson",
+        "data/by-country/am.geojson",
+        "data/by-country/ao.geojson",
+        "data/by-country/aq.geojson",
+        "data/by-country/ar.geojson",
+        "data/by-country/as.geojson",
+        "data/by-country/at.geojson",
+        "data/by-country/au.geojson",
+        "data/by-country/aw.geojson",
+        "data/by-country/ax.geojson",
+        "data/by-country/az.geojson",
+        "data/by-country/ba.geojson",
+        "data/by-country/bb.geojson",
+        "data/by-country/bd.geojson",
+        "data/by-country/be.geojson",
+        "data/by-country/bf.geojson",
+        "data/by-country/bg.geojson",
+        "data/by-country/bh.geojson",
+        "data/by-country/bi.geojson",
+        "data/by-country/bj.geojson",
+        "data/by-country/bl.geojson",
+        "data/by-country/bm.geojson",
+        "data/by-country/bn.geojson",
+        "data/by-country/bo.geojson",
+        "data/by-country/br.geojson",
+        "data/by-country/bs.geojson",
+        "data/by-country/bt.geojson",
+        "data/by-country/bw.geojson",
+        "data/by-country/by.geojson",
+        "data/by-country/bz.geojson",
+        "data/by-country/ca.geojson",
+        "data/by-country/cd.geojson",
+        "data/by-country/cf.geojson",
+        "data/by-country/cg.geojson",
+        "data/by-country/ch.geojson",
+        "data/by-country/ci.geojson",
+        "data/by-country/ck.geojson",
+        "data/by-country/cl.geojson",
+        "data/by-country/cm.geojson",
+        "data/by-country/cn.geojson",
+        "data/by-country/co.geojson",
+        "data/by-country/cr.geojson",
+        "data/by-country/cu.geojson",
+        "data/by-country/cv.geojson",
+        "data/by-country/cw.geojson",
+        "data/by-country/cy.geojson",
+        "data/by-country/cz.geojson",
+        "data/by-country/de.geojson",
+        "data/by-country/dj.geojson",
+        "data/by-country/dk.geojson",
+        "data/by-country/dm.geojson",
+        "data/by-country/do.geojson",
+        "data/by-country/dz.geojson",
+        "data/by-country/ec.geojson",
+        "data/by-country/ee.geojson",
+        "data/by-country/eg.geojson",
+        "data/by-country/eh.geojson",
+        "data/by-country/er.geojson",
+        "data/by-country/es.geojson",
+        "data/by-country/et.geojson",
+        "data/by-country/fi.geojson",
+        "data/by-country/fj.geojson",
+        "data/by-country/fk.geojson",
+        "data/by-country/fm.geojson",
+        "data/by-country/fo.geojson",
+        "data/by-country/fr.geojson",
+        "data/by-country/ga.geojson",
+        "data/by-country/gb.geojson",
+        "data/by-country/gd.geojson",
+        "data/by-country/ge.geojson",
+        "data/by-country/gg.geojson",
+        "data/by-country/gh.geojson",
+        "data/by-country/gi.geojson",
+        "data/by-country/gl.geojson",
+        "data/by-country/gm.geojson",
+        "data/by-country/gn.geojson",
+        "data/by-country/gq.geojson",
+        "data/by-country/gr.geojson",
+        "data/by-country/gs.geojson",
+        "data/by-country/gt.geojson",
+        "data/by-country/gu.geojson",
+        "data/by-country/gw.geojson",
+        "data/by-country/gy.geojson",
+        "data/by-country/hk.geojson",
+        "data/by-country/hm.geojson",
+        "data/by-country/hn.geojson",
+        "data/by-country/hr.geojson",
+        "data/by-country/ht.geojson",
+        "data/by-country/hu.geojson",
+        "data/by-country/id.geojson",
+        "data/by-country/ie.geojson",
+        "data/by-country/il.geojson",
+        "data/by-country/im.geojson",
+        "data/by-country/in.geojson",
+        "data/by-country/io.geojson",
+        "data/by-country/iq.geojson",
+        "data/by-country/ir.geojson",
+        "data/by-country/is.geojson",
+        "data/by-country/it.geojson",
+        "data/by-country/je.geojson",
+        "data/by-country/jm.geojson",
+        "data/by-country/jo.geojson",
+        "data/by-country/jp.geojson",
+        "data/by-country/ke.geojson",
+        "data/by-country/kg.geojson",
+        "data/by-country/kh.geojson",
+        "data/by-country/ki.geojson",
+        "data/by-country/km.geojson",
+        "data/by-country/kn.geojson",
+        "data/by-country/kp.geojson",
+        "data/by-country/kr.geojson",
+        "data/by-country/kw.geojson",
+        "data/by-country/ky.geojson",
+        "data/by-country/kz.geojson",
+        "data/by-country/la.geojson",
+        "data/by-country/lb.geojson",
+        "data/by-country/lc.geojson",
+        "data/by-country/li.geojson",
+        "data/by-country/lk.geojson",
+        "data/by-country/lr.geojson",
+        "data/by-country/ls.geojson",
+        "data/by-country/lt.geojson",
+        "data/by-country/lu.geojson",
+        "data/by-country/lv.geojson",
+        "data/by-country/ly.geojson",
+        "data/by-country/ma.geojson",
+        "data/by-country/mc.geojson",
+        "data/by-country/md.geojson",
+        "data/by-country/me.geojson",
+        "data/by-country/mf.geojson",
+        "data/by-country/mg.geojson",
+        "data/by-country/mh.geojson",
+        "data/by-country/mk.geojson",
+        "data/by-country/ml.geojson",
+        "data/by-country/mm.geojson",
+        "data/by-country/mn.geojson",
+        "data/by-country/mo.geojson",
+        "data/by-country/mp.geojson",
+        "data/by-country/mr.geojson",
+        "data/by-country/ms.geojson",
+        "data/by-country/mt.geojson",
+        "data/by-country/mu.geojson",
+        "data/by-country/mv.geojson",
+        "data/by-country/mw.geojson",
+        "data/by-country/mx.geojson",
+        "data/by-country/my.geojson",
+        "data/by-country/mz.geojson",
+        "data/by-country/na.geojson",
+        "data/by-country/nc.geojson",
+        "data/by-country/ne.geojson",
+        "data/by-country/nf.geojson",
+        "data/by-country/ng.geojson",
+        "data/by-country/ni.geojson",
+        "data/by-country/nl.geojson",
+        "data/by-country/no.geojson",
+        "data/by-country/np.geojson",
+        "data/by-country/nr.geojson",
+        "data/by-country/nu.geojson",
+        "data/by-country/nz.geojson",
+        "data/by-country/om.geojson",
+        "data/by-country/pa.geojson",
+        "data/by-country/pe.geojson",
+        "data/by-country/pf.geojson",
+        "data/by-country/pg.geojson",
+        "data/by-country/ph.geojson",
+        "data/by-country/pk.geojson",
+        "data/by-country/pl.geojson",
+        "data/by-country/pm.geojson",
+        "data/by-country/pn.geojson",
+        "data/by-country/pr.geojson",
+        "data/by-country/ps.geojson",
+        "data/by-country/pt.geojson",
+        "data/by-country/pw.geojson",
+        "data/by-country/py.geojson",
+        "data/by-country/qa.geojson",
+        "data/by-country/ro.geojson",
+        "data/by-country/rs.geojson",
+        "data/by-country/ru.geojson",
+        "data/by-country/rw.geojson",
+        "data/by-country/sa.geojson",
+        "data/by-country/sb.geojson",
+        "data/by-country/sc.geojson",
+        "data/by-country/sd.geojson",
+        "data/by-country/se.geojson",
+        "data/by-country/sg.geojson",
+        "data/by-country/sh.geojson",
+        "data/by-country/si.geojson",
+        "data/by-country/sk.geojson",
+        "data/by-country/sl.geojson",
+        "data/by-country/sm.geojson",
+        "data/by-country/sn.geojson",
+        "data/by-country/so.geojson",
+        "data/by-country/sr.geojson",
+        "data/by-country/ss.geojson",
+        "data/by-country/st.geojson",
+        "data/by-country/sv.geojson",
+        "data/by-country/sx.geojson",
+        "data/by-country/sy.geojson",
+        "data/by-country/sz.geojson",
+        "data/by-country/tc.geojson",
+        "data/by-country/td.geojson",
+        "data/by-country/tf.geojson",
+        "data/by-country/tg.geojson",
+        "data/by-country/th.geojson",
+        "data/by-country/tj.geojson",
+        "data/by-country/tl.geojson",
+        "data/by-country/tm.geojson",
+        "data/by-country/tn.geojson",
+        "data/by-country/to.geojson",
+        "data/by-country/tr.geojson",
+        "data/by-country/tt.geojson",
+        "data/by-country/tv.geojson",
+        "data/by-country/tw.geojson",
+        "data/by-country/tz.geojson",
+        "data/by-country/ua.geojson",
+        "data/by-country/ug.geojson",
+        "data/by-country/um.geojson",
+        "data/by-country/us.geojson",
+        "data/by-country/uy.geojson",
+        "data/by-country/uz.geojson",
+        "data/by-country/va.geojson",
+        "data/by-country/vc.geojson",
+        "data/by-country/ve.geojson",
+        "data/by-country/vg.geojson",
+        "data/by-country/vi.geojson",
+        "data/by-country/vn.geojson",
+        "data/by-country/vu.geojson",
+        "data/by-country/wf.geojson",
+        "data/by-country/ws.geojson",
+        "data/by-country/xk.geojson",
+        "data/by-country/ye.geojson",
+        "data/by-country/za.geojson",
+        "data/by-country/zm.geojson",
+        "data/by-country/zw.geojson"
+      ],
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "bytes": 3865652,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name (Natural Earth NAME)"
+          },
+          {
+            "name": "adm0_a3",
+            "type": "string",
+            "description": "Natural Earth ADM0_A3, unique for every feature, also those without an ISO code"
+          },
+          {
+            "name": "name_long",
+            "type": "string",
+            "description": "Longer common name"
+          },
+          {
+            "name": "formal_name",
+            "type": "string",
+            "description": "Official name"
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2; empty when the area has no code"
+          },
+          {
+            "name": "iso_a3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3; empty when the area has no code"
+          },
+          {
+            "name": "iso_n3",
+            "type": "string",
+            "description": "ISO 3166-1 numeric, three digits"
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "sovereign country, country, dependency, disputed, indeterminate, lease, sovereignty or breakaway"
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Name of the sovereign state; empty for disputed areas"
+          },
+          {
+            "name": "sovereign_iso_a3",
+            "type": "string",
+            "description": "ISO alpha-3 of the sovereign state; lists the dependencies of a country"
+          },
+          {
+            "name": "disputed",
+            "type": "boolean",
+            "description": "True for an area that several countries claim"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Africa, Antarctica, Asia, Europe, North America, Oceania, South America or Seven seas (open ocean)"
+          },
+          {
+            "name": "region_un",
+            "type": "string",
+            "description": "United Nations region"
+          },
+          {
+            "name": "subregion",
+            "type": "string",
+            "description": "United Nations subregion"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimate, see the population year"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year of the population estimate"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in km², computed from the full 1:10m geometry"
+          },
+          {
+            "name": "label_lat",
+            "type": "number",
+            "description": "Latitude of the point where Natural Earth puts the name"
+          },
+          {
+            "name": "label_lng",
+            "type": "number",
+            "description": "Longitude of the label point"
+          },
+          {
+            "name": "bbox",
+            "type": "array",
+            "itemType": "number",
+            "description": "west,south,east,north; west is larger than east when the area crosses the antimeridian"
+          },
+          {
+            "name": "neighbours",
+            "type": "array",
+            "itemType": "string",
+            "description": "ISO alpha-3 codes of the countries it shares a border with, comma separated"
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital city; several capitals are joined with \" / \""
+          }
+        ]
+      }
+    }
+  ]
+}

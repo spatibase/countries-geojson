@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Montserrat","name_long":"Montserrat","formal_name":null,"iso_a2":"MS","iso_a3":"MSR","iso_n3":"500","adm0_a3":"MSR","wikidata":"Q13353","type":"dependency","sovereign":"United Kingdom","sovereign_iso_a3":"GBR","disputed":false,"continent":"North America","region_un":"Americas","subregion":"Caribbean","population":4649,"population_year":2019,"area_km2":99.597,"label_lat":16.73717,"label_lng":-62.188252,"bbox":[-62.23013,16.67536,-62.14053,16.81932],"neighbours":[],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-62.14737,16.74429],[-62.20202,16.81932],[-62.23013,16.72761],[-62.21886,16.68871],[-62.16788,16.67536],[-62.14053,16.69648],[-62.14737,16.74429]]]}}
+]}

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"St-Barthélemy","name_long":"Saint-Barthélemy","formal_name":"Saint-Barthélemy","iso_a2":"BL","iso_a3":"BLM","iso_n3":"652","adm0_a3":"BLM","wikidata":"Q25362","type":"dependency","sovereign":"France","sovereign_iso_a3":"FRA","disputed":false,"continent":"North America","region_un":"Americas","subregion":"Caribbean","population":9961,"population_year":2017,"area_km2":24.422,"label_lat":17.901987,"label_lng":-62.833193,"bbox":[-62.86734,17.88199,-62.79166,17.92914],"neighbours":[],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-62.83886,17.88199],[-62.79166,17.91547],[-62.85741,17.92504],[-62.83886,17.88199]]]}}
+]}

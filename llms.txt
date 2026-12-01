@@ -1,0 +1,37 @@
+# Countries GeoJSON
+
+> Every country and territory of the world as GeoJSON boundaries with ISO codes, capitals, population, area and neighbours. Public domain (Natural Earth), snapshot 2026-12-01. A live API serves the same data without a key.
+
+Load the live API first, use the files as a fallback. Borders are Natural Earth's de facto lines; disputed areas are features of their own. bbox is west,south,east,north with west larger than east across the antimeridian.
+
+## Start here
+- [README](https://raw.githubusercontent.com/spatibase/countries-geojson/main/README.md): the copy-paste prompt, one-country examples, files and fields
+- [AGENTS.md](https://raw.githubusercontent.com/spatibase/countries-geojson/main/AGENTS.md): layout, fields, URL patterns, antimeridian and disputed areas, for coding agents
+- [datapackage.json](https://raw.githubusercontent.com/spatibase/countries-geojson/main/datapackage.json): Frictionless Data Package with the schema of every file
+
+## Live API
+- [One country](https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/entries.geojson?filter[iso_a2]=DE): entries.geojson?filter[iso_a2]=DE
+- [Which country is this point in](https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/entries?contains=2.35,48.86): entries?contains=lng,lat
+- [All countries](https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/entries.geojson?limit=5000): entries.geojson?limit=5000
+- [OpenAPI file](https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/openapi.json): typed spec of the fields
+
+## Files
+- [countries.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.geojson): every feature, standard level of detail
+- [countries-light.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries-light.geojson): the light level
+- [countries.csv](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.csv): the facts without geometry
+- [data/by-country/de.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/by-country/de.geojson): one country, lower-case ISO alpha-2 as the file name
+- [Worldviews release](https://github.com/spatibase/countries-geojson/releases/latest): 31 worldviews as a zip
+
+## README sections
+- [Use it with your AI agent](https://github.com/spatibase/countries-geojson#use-it-with-your-ai-agent)
+- [Get a country](https://github.com/spatibase/countries-geojson#get-a-country)
+- [Files](https://github.com/spatibase/countries-geojson#files)
+- [Fields](https://github.com/spatibase/countries-geojson#fields)
+- [About borders](https://github.com/spatibase/countries-geojson#about-borders)
+- [Countries and their files](https://raw.githubusercontent.com/spatibase/countries-geojson/main/COUNTRIES.md): code, map file and page of every country
+- [Live map](https://github.com/spatibase/countries-geojson/blob/main/MAP.md): Africa as an interactive map on GitHub
+
+## Spatibase
+- [Agent quickstart](https://spatibase.com/agents/quickstart.md?ref=gh-countries): host a copy of the dataset with your own fields
+- [Docs](https://spatibase.com/docs/?ref=gh-countries): the Content Delivery API and the MCP connector
+- [Datasets](https://spatibase.com/datasets?ref=gh-countries): free datasets as APIs

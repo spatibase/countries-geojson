@@ -1,0 +1,13 @@
+Countries GeoJSON: public domain
+
+The boundaries and facts in this repository are derived from Natural Earth (https://www.naturalearthdata.com/), version 5.1.2,
+which is in the public domain: "No permission is needed to use Natural Earth. Crediting the authors is unnecessary."
+(https://www.naturalearthdata.com/about/terms-of-use/)
+
+Spatibase reserves no rights in the files we derived from it (simplification, the facts we added, the per-country files, the CSV).
+Use them for anything, commercial or not, with or without credit. A credit to Natural Earth is appreciated, not required.
+
+The data comes as is, without warranty. The lines are simplified for maps: not for legal, survey or navigation use, and no
+statement about any territorial claim.
+
+The generator scripts and the README text are not part of the data; this repository contains no code.

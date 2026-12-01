@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Gibraltar","name_long":"Gibraltar","formal_name":null,"iso_a2":"GI","iso_a3":"GIB","iso_n3":"292","adm0_a3":"GIB","wikidata":"Q1410","type":"disputed","sovereign":null,"sovereign_iso_a3":null,"disputed":true,"continent":"Europe","region_un":"Europe","subregion":"Southern Europe","population":33701,"population_year":2019,"area_km2":3.693,"label_lat":36.129426,"label_lng":-5.3467,"bbox":[-5.35839,36.1105,-5.33877,36.14112],"neighbours":["ESP"],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-5.35839,36.14111],[-5.35025,36.11929],[-5.33906,36.12385],[-5.33877,36.14112],[-5.35839,36.14111]]]}}
+]}

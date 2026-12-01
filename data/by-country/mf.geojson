@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"St-Martin","name_long":"Saint-Martin","formal_name":"Saint-Martin (French part)","iso_a2":"MF","iso_a3":"MAF","iso_n3":"663","adm0_a3":"MAF","wikidata":"Q126125","type":"dependency","sovereign":"France","sovereign_iso_a3":"FRA","disputed":false,"continent":"North America","region_un":"Americas","subregion":"Caribbean","population":38002,"population_year":2019,"area_km2":68.282,"label_lat":18.081302,"label_lng":-63.049399,"bbox":[-63.14684,18.03339,-63.01073,18.12214],"neighbours":["SXM"],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-63.01757,18.03339],[-63.01073,18.04084],[-63.01765,18.12214],[-63.07087,18.11001],[-63.107,18.06212],[-63.01757,18.03339]]]}}
+]}
