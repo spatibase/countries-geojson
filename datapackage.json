@@ -807,6 +807,157 @@
           }
         ]
       }
+    },
+    {
+      "name": "by-area",
+      "title": "One file per area without an ISO code",
+      "description": "One GeoJSON file per Natural Earth feature that has no ISO alpha-2 code (disputed areas, leased areas, remote islands), named by its adm0_a3 code in lower case, standard level of detail.",
+      "path": [
+        "data/by-area/atc.geojson",
+        "data/by-area/bjn.geojson",
+        "data/by-area/bri.geojson",
+        "data/by-area/brt.geojson",
+        "data/by-area/clp.geojson",
+        "data/by-area/cnm.geojson",
+        "data/by-area/csi.geojson",
+        "data/by-area/cyn.geojson",
+        "data/by-area/esb.geojson",
+        "data/by-area/ioa.geojson",
+        "data/by-area/kab.geojson",
+        "data/by-area/kas.geojson",
+        "data/by-area/pga.geojson",
+        "data/by-area/scr.geojson",
+        "data/by-area/ser.geojson",
+        "data/by-area/sol.geojson",
+        "data/by-area/spi.geojson",
+        "data/by-area/usg.geojson",
+        "data/by-area/wsb.geojson"
+      ],
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "bytes": 23180,
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Common name (Natural Earth NAME)"
+          },
+          {
+            "name": "adm0_a3",
+            "type": "string",
+            "description": "Natural Earth ADM0_A3, unique for every feature, also those without an ISO code"
+          },
+          {
+            "name": "name_long",
+            "type": "string",
+            "description": "Longer common name"
+          },
+          {
+            "name": "formal_name",
+            "type": "string",
+            "description": "Official name"
+          },
+          {
+            "name": "iso_a2",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-2; empty when the area has no code"
+          },
+          {
+            "name": "iso_a3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3; empty when the area has no code"
+          },
+          {
+            "name": "iso_n3",
+            "type": "string",
+            "description": "ISO 3166-1 numeric, three digits"
+          },
+          {
+            "name": "wikidata",
+            "type": "string",
+            "description": "Wikidata item"
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "sovereign country, country, dependency, disputed, indeterminate, lease, sovereignty or breakaway"
+          },
+          {
+            "name": "sovereign",
+            "type": "string",
+            "description": "Name of the sovereign state; empty for disputed areas"
+          },
+          {
+            "name": "sovereign_iso_a3",
+            "type": "string",
+            "description": "ISO alpha-3 of the sovereign state; lists the dependencies of a country"
+          },
+          {
+            "name": "disputed",
+            "type": "boolean",
+            "description": "True for an area that several countries claim"
+          },
+          {
+            "name": "continent",
+            "type": "string",
+            "description": "Africa, Antarctica, Asia, Europe, North America, Oceania, South America or Seven seas (open ocean)"
+          },
+          {
+            "name": "region_un",
+            "type": "string",
+            "description": "United Nations region"
+          },
+          {
+            "name": "subregion",
+            "type": "string",
+            "description": "United Nations subregion"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Estimate, see the population year"
+          },
+          {
+            "name": "population_year",
+            "type": "integer",
+            "description": "Year of the population estimate"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area in km², computed from the full 1:10m geometry"
+          },
+          {
+            "name": "label_lat",
+            "type": "number",
+            "description": "Latitude of the point where Natural Earth puts the name"
+          },
+          {
+            "name": "label_lng",
+            "type": "number",
+            "description": "Longitude of the label point"
+          },
+          {
+            "name": "bbox",
+            "type": "array",
+            "itemType": "number",
+            "description": "west,south,east,north; west is larger than east when the area crosses the antimeridian"
+          },
+          {
+            "name": "neighbours",
+            "type": "array",
+            "itemType": "string",
+            "description": "ISO alpha-3 codes of the countries it shares a border with, comma separated"
+          },
+          {
+            "name": "capital",
+            "type": "string",
+            "description": "Capital city; several capitals are joined with \" / \""
+          }
+        ]
+      }
     }
   ]
 }

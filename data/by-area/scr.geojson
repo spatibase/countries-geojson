@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Scarborough Reef","name_long":"Scarborough Reef","formal_name":null,"iso_a2":null,"iso_a3":null,"iso_n3":null,"adm0_a3":"SCR","wikidata":"Q628716","type":"indeterminate","sovereign":null,"sovereign_iso_a3":null,"disputed":true,"continent":"Asia","region_un":"Asia","subregion":"South-Eastern Asia","population":0,"population_year":2019,"area_km2":0.098,"label_lat":15.152039,"label_lng":117.753812,"bbox":[117.75186,15.15008,117.75569,15.15437],"neighbours":[],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[117.75389,15.15437],[117.75186,15.15189],[117.75389,15.15008],[117.75569,15.15189],[117.75389,15.15437]]]}}
+]}

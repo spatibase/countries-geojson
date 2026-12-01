@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Serranilla Bank","name_long":"Serranilla Bank","formal_name":null,"iso_a2":null,"iso_a3":null,"iso_n3":null,"adm0_a3":"SER","wikidata":"Q1169008","type":"indeterminate","sovereign":null,"sovereign_iso_a3":null,"disputed":true,"continent":"North America","region_un":"Americas","subregion":"Caribbean","population":0,"population_year":2019,"area_km2":0.105,"label_lat":15.864308,"label_lng":-78.638239,"bbox":[-78.64041,15.86209,-78.63687,15.8673],"neighbours":[],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-78.63707,15.86209],[-78.63687,15.8673],[-78.64041,15.864],[-78.63707,15.86209]]]}}
+]}

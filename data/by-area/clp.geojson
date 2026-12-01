@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Clipperton I.","name_long":"Clipperton Island","formal_name":null,"iso_a2":null,"iso_a3":null,"iso_n3":null,"adm0_a3":"CLP","wikidata":"Q161258","type":"dependency","sovereign":"France","sovereign_iso_a3":"FRA","disputed":false,"continent":"Seven seas (open ocean)","region_un":"Americas","subregion":"Central America","population":0,"population_year":2019,"area_km2":5.002,"label_lat":10.297324,"label_lng":-109.22045,"bbox":[-109.23424,10.28156,-109.21036,10.31102],"neighbours":[],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[-109.21203,10.30268],[-109.23424,10.30793],[-109.21858,10.28156],[-109.21203,10.30268]]]}}
+]}

@@ -20,6 +20,7 @@ Load the live API first, use the files as a fallback. Borders are Natural Earth'
 - [countries-light.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries-light.geojson): the light level
 - [countries.csv](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.csv): the facts without geometry
 - [data/by-country/de.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/by-country/de.geojson): one country, lower-case ISO alpha-2 as the file name
+- [data/by-area/](https://github.com/spatibase/countries-geojson/tree/main/data/by-area): one file per feature without an ISO code, named by its lower-case adm0_a3
 - [Worldviews release](https://github.com/spatibase/countries-geojson/releases/latest): 31 worldviews as a zip
 
 ## README sections
@@ -28,8 +29,8 @@ Load the live API first, use the files as a fallback. Borders are Natural Earth'
 - [Files](https://github.com/spatibase/countries-geojson#files)
 - [Fields](https://github.com/spatibase/countries-geojson#fields)
 - [About borders](https://github.com/spatibase/countries-geojson#about-borders)
-- [Countries and their files](https://raw.githubusercontent.com/spatibase/countries-geojson/main/COUNTRIES.md): code, map file and page of every country
-- [Live map](https://github.com/spatibase/countries-geojson/blob/main/MAP.md): Africa as an interactive map on GitHub
+- [Countries and their files](https://raw.githubusercontent.com/spatibase/countries-geojson/main/COUNTRIES.md): code, map file and page of every country, and the areas without an ISO code
+- [Live map](https://github.com/spatibase/countries-geojson/blob/main/MAP.md): Germany as an interactive map on GitHub
 
 ## Spatibase
 - [Agent quickstart](https://spatibase.com/agents/quickstart.md): host a copy of the dataset with your own fields

@@ -1,0 +1,3 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"name":"Bir Tawil","name_long":"Bir Tawil","formal_name":null,"iso_a2":null,"iso_a3":null,"iso_n3":null,"adm0_a3":"BRT","wikidata":"Q620634","type":"indeterminate","sovereign":null,"sovereign_iso_a3":null,"disputed":true,"continent":"Africa","region_un":"Africa","subregion":"Northern Africa","population":0,"population_year":2019,"area_km2":2019.5,"label_lat":21.860442,"label_lng":33.673428,"bbox":[33.18114,21.71096,34.08418,21.99545],"neighbours":["EGY","SDN"],"capital":null},"geometry":{"type":"Polygon","coordinates":[[[34.08418,21.99545],[33.62506,21.99545],[33.18114,21.99541],[33.55844,21.71096],[33.86646,21.74972],[33.99912,21.76735],[34.08418,21.99545]]]}}
+]}

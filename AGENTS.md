@@ -16,6 +16,7 @@ In the API an entry's name is `title` and its type is `country_type`; every othe
 - `data/countries-light.geojson`: the same, light level (about 1:110m, four decimals)
 - `data/countries.csv`: the facts without geometry; neighbours separated by semicolons; bbox as four columns
 - `data/by-country/<iso_a2 lower case>.geojson`: one file per feature that has an ISO alpha-2 code, standard level
+- `data/by-area/<adm0_a3 lower case>.geojson`: one file per feature without an ISO alpha-2 code (disputed areas, leased areas, remote islands), standard level; the status is Natural Earth's classification
 - `datapackage.json`: Frictionless Data Package, a schema for every resource
 - `images/`: the map pictures of the README
 - The 31 worldviews are not in git: they are in `worldviews-<snapshot>.zip` on the latest release (https://github.com/spatibase/countries-geojson/releases/latest)
@@ -48,7 +49,7 @@ In the API an entry's name is `title` and its type is `country_type`; every othe
 - `bbox`: west,south,east,north; west is larger than east when the area crosses the antimeridian
 - `neighbours`: ISO alpha-3 codes of the countries it shares a border with, comma separated
 - `capital`: Capital city; several capitals are joined with " / "
-Missing codes are null, never -99. Features without an ISO alpha-2 code (some disputed areas and open-ocean islands) are in the world files but have no per-country file.
+Missing codes are null, never -99. Features without an ISO alpha-2 code (some disputed areas and open-ocean islands) are in the world files and have a file in `data/by-area/` instead.
 
 ## Antimeridian
 Coordinates stay inside -180..180 and polygons are cut at the antimeridian, so every file draws correctly in MapLibre, Leaflet and QGIS. The `bbox` property is not cut: west is larger than east when an area crosses it (Russia, the United States, Fiji and Kiribati). Fit maps with that in mind (split the box at 180 when west > east). Antarctica's box is -180..180.

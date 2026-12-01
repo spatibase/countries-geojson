@@ -9,7 +9,11 @@ Every country and territory of the world as GeoJSON boundaries, with ISO codes, 
 
 <sub>[Map: Wherebox](https://wherebox.dev) | © OpenStreetMap contributors, OpenFreeMap | Boundaries: [Natural Earth](https://www.naturalearthdata.com/)</sub>
 
-**See it live:** [an interactive map of Africa](MAP.md) (GitHub renders it), and every file in [data/by-country](data/by-country) opens as a map. To see only the data, without a basemap, open [all countries in the GeoJSON viewer](https://spatibase.com/tools/geojson-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fspatibase%2Fcountries-geojson%2Fmain%2Fdata%2Fcountries-light.geojson).
+**See it live:** [an interactive map of Germany](MAP.md) (GitHub renders it), and every file in [data/by-country](data/by-country) opens as a map.
+
+**Find a country:** [COUNTRIES.md](COUNTRIES.md) lists every country with its name, code and a link to its file and map. The files themselves are named by code (`de.geojson`).
+
+**Without a basemap:** open [all countries in the GeoJSON viewer](https://spatibase.com/tools/geojson-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fspatibase%2Fcountries-geojson%2Fmain%2Fdata%2Fcountries-light.geojson).
 
 ## Use it with your AI agent
 
@@ -101,6 +105,7 @@ curl "https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509
 | [data/countries-light.geojson](data/countries-light.geojson) | The same at the light level (about 1:110m) | 943 KB |
 | [data/countries.csv](data/countries.csv) | The facts without geometry, one row per feature | 57 KB |
 | [data/by-country/](data/by-country) | One GeoJSON file per country, named by its lower-case ISO alpha-2 code, 239 files | 3.7 MB |
+| [data/by-area/](data/by-area) | One file per feature without an ISO code (disputed areas, leased areas, remote islands), named by its lower-case `adm0_a3`, 19 files | 23 KB |
 | [datapackage.json](datapackage.json) | Frictionless Data Package: every file with its schema and licence | |
 
 - **Every `.geojson` opens as a map on GitHub.** Click one in the file list.
@@ -150,7 +155,7 @@ Borders are political and not every country agrees on them. This dataset takes n
 
 Pages for the dataset and for single countries are coming on [spatibase.com](https://spatibase.com/datasets); this list gets a link for each page on the day it goes live.
 
-The full list with every country's code, map file and page is in [COUNTRIES.md](COUNTRIES.md).
+The full list with every country's code, map file and page is in [COUNTRIES.md](COUNTRIES.md), which also lists the areas without an ISO code.
 
 ## Host it and add your own data
 
