@@ -9,7 +9,7 @@ Every country and territory of the world as GeoJSON boundaries, with ISO codes, 
 
 <sub>[Map: Wherebox](https://wherebox.dev) | © OpenStreetMap contributors, OpenFreeMap | Boundaries: [Natural Earth](https://www.naturalearthdata.com/)</sub>
 
-**See it live:** [an interactive map of Africa](MAP.md) (GitHub renders it), and every file in [data/by-country](data/by-country) opens as a map.
+**See it live:** [an interactive map of Africa](MAP.md) (GitHub renders it), and every file in [data/by-country](data/by-country) opens as a map. To see only the data, without a basemap, open [all countries in the GeoJSON viewer](https://spatibase.com/tools/geojson-viewer/?url=https%3A%2F%2Fraw.githubusercontent.com%2Fspatibase%2Fcountries-geojson%2Fmain%2Fdata%2Fcountries-light.geojson).
 
 ## Use it with your AI agent
 
