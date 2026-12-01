@@ -14,7 +14,6 @@ In the API an entry's name is `title` and its type is `country_type`; every othe
 ## Layout
 - `data/countries.geojson`: all features, standard level (about 1:50m, five decimals)
 - `data/countries-light.geojson`: the same, light level (about 1:110m, four decimals)
-- `data/countries.csv`: the facts without geometry; neighbours separated by semicolons; bbox as four columns
 - `data/by-country/<iso_a2 lower case>.geojson`: one file per feature that has an ISO alpha-2 code, standard level
 - `data/by-area/<adm0_a3 lower case>.geojson`: one file per feature without an ISO alpha-2 code (disputed areas, leased areas, remote islands), standard level; the status is Natural Earth's classification
 - `datapackage.json`: Frictionless Data Package, a schema for every resource

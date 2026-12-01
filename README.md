@@ -29,7 +29,7 @@ Load it from the live API first (shared, read-only, cached with ETags, CORS open
 - One continent: https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/entries?filter[continent]=Europe&limit=100 (also filter[country_type], filter[disputed]=true, q=<name>, bbox=<minLng>,<minLat>,<maxLng>,<maxLat>)
 - Typed OpenAPI file, generate types from it instead of guessing field names: https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509e8f6f2646/openapi.json
 If I want no network dependency, use the files instead:
-- https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/by-country/de.geojson (one country, lower-case ISO alpha-2 as the file name), https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/countries.geojson (all), https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/countries-light.geojson (all, a quarter of the size), https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/countries.csv (facts without geometry)
+- https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/by-country/de.geojson (one country, lower-case ISO alpha-2 as the file name), https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/countries.geojson (all), https://raw.githubusercontent.com/spatibase/countries-geojson/main/data/countries-light.geojson (all, a quarter of the size)
 - The same through jsDelivr, pinned to a snapshot: https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.geojson
 
 Fields: each feature carries these properties (in the API they sit under "fields"; there the name is "title" and the type is "country_type"):
@@ -103,7 +103,6 @@ curl "https://api.spatibase.com/delivery/v1/projects/27cedaa6-e71f-467f-884d-509
 |---|---|---|
 | [data/countries.geojson](data/countries.geojson) | Every feature, standard level of detail (about 1:50m) | 3.7 MB |
 | [data/countries-light.geojson](data/countries-light.geojson) | The same at the light level (about 1:110m) | 943 KB |
-| [data/countries.csv](data/countries.csv) | The facts without geometry, one row per feature | 57 KB |
 | [data/by-country/](data/by-country) | One GeoJSON file per country, named by its lower-case ISO alpha-2 code, 239 files | 3.7 MB |
 | [data/by-area/](data/by-area) | One file per feature without an ISO code (disputed areas, leased areas, remote islands), named by its lower-case `adm0_a3`, 19 files | 23 KB |
 | [datapackage.json](datapackage.json) | Frictionless Data Package: every file with its schema and licence | |

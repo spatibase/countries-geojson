@@ -18,7 +18,6 @@ Load the live API first, use the files as a fallback. Borders are Natural Earth'
 ## Files
 - [countries.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.geojson): every feature, standard level of detail
 - [countries-light.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries-light.geojson): the light level
-- [countries.csv](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/countries.csv): the facts without geometry
 - [data/by-country/de.geojson](https://cdn.jsdelivr.net/gh/spatibase/countries-geojson@v2026.12.01/data/by-country/de.geojson): one country, lower-case ISO alpha-2 as the file name
 - [data/by-area/](https://github.com/spatibase/countries-geojson/tree/main/data/by-area): one file per feature without an ISO code, named by its lower-case adm0_a3
 - [Worldviews release](https://github.com/spatibase/countries-geojson/releases/latest): 31 worldviews as a zip
